@@ -1,224 +1,224 @@
 nome,Depressao_Ponto_Orvalho,DSC_Soares,Probabilidade_Fogo,Classe_Risco,Cor_Risco,Data_Atualizacao
-Baía da Traição,6.6,8.07,0.3,1. Nulo,#A1A1A1,17/12/2026
-São Sebastião do Umbuzeiro,20.4,22.77,4.3,4. Alto (Alerta),#DE5C0B,17/12/2026
-Aroeiras,9.7,12.92,0.5,2. Baixo,#C0C276,17/12/2026
-Santa Cecília,10.8,16.78,0.6,2. Baixo,#C0C276,17/12/2026
-Alcantil,10.9,27.49,0.6,2. Baixo,#C0C276,17/12/2026
-Gado Bravo,9.3,17.03,0.5,2. Baixo,#C0C276,17/12/2026
-Campina Grande,11.0,29.59,0.7,2. Baixo,#C0C276,17/12/2026
-Serra Redonda,11.2,3.27,0.7,2. Baixo,#C0C276,17/12/2026
-Salgadinho,15.4,32.8,1.6,2. Baixo,#C0C276,17/12/2026
-Montadas,11.1,19.98,0.7,2. Baixo,#C0C276,17/12/2026
-Junco do Seridó,15.3,35.6,1.6,2. Baixo,#C0C276,17/12/2026
-Cuitegi,10.4,6.65,0.6,2. Baixo,#C0C276,17/12/2026
+Baía da Traição,6.0,5.63,0.2,1. Nulo,#A1A1A1,18/12/2026
+São Sebastião do Umbuzeiro,22.8,23.67,6.9,5. Muito Alto,#DE1010,18/12/2026
+Aroeiras,11.2,13.79,0.7,2. Baixo,#C0C276,18/12/2026
+Santa Cecília,13.1,11.58,1.0,2. Baixo,#C0C276,18/12/2026
+Alcantil,14.2,28.0,1.3,2. Baixo,#C0C276,18/12/2026
+Gado Bravo,11.4,17.79,0.7,2. Baixo,#C0C276,18/12/2026
+Campina Grande,10.6,30.1,0.6,2. Baixo,#C0C276,18/12/2026
+Serra Redonda,10.3,4.27,0.5,2. Baixo,#C0C276,18/12/2026
+Salgadinho,17.4,33.6,2.4,3. Moderado,#E8A523,18/12/2026
+Montadas,9.7,7.95,0.5,2. Baixo,#C0C276,18/12/2026
+Junco do Seridó,17.2,24.64,2.3,3. Moderado,#E8A523,18/12/2026
+Cuitegi,10.7,4.64,0.6,2. Baixo,#C0C276,18/12/2026
 Pedra Lavrada,14.3,25.09,1.3,2. Baixo,#C0C276,17/12/2026
-Borborema,8.4,5.78,0.4,1. Nulo,#A1A1A1,17/12/2026
-Nova Floresta,12.1,18.77,0.8,2. Baixo,#C0C276,17/12/2026
+Borborema,7.2,4.04,0.3,1. Nulo,#A1A1A1,18/12/2026
+Nova Floresta,10.1,19.57,0.5,2. Baixo,#C0C276,18/12/2026
 São José do Brejo do Cruz,14.9,32.8,1.5,2. Baixo,#C0C276,17/12/2026
-Pedro Régis,10.1,17.44,0.5,2. Baixo,#C0C276,17/12/2026
+Pedro Régis,10.1,12.01,0.5,2. Baixo,#C0C276,18/12/2026
 Puxinanã,10.8,21.21,0.6,2. Baixo,#C0C276,17/12/2026
-Baraúna,14.3,23.7,1.3,2. Baixo,#C0C276,17/12/2026
+Baraúna,13.5,24.36,1.1,2. Baixo,#C0C276,18/12/2026
 Cacimba de Areia,17.3,35.6,2.4,3. Moderado,#E8A523,17/12/2026
-Conde,6.7,5.59,0.3,1. Nulo,#A1A1A1,17/12/2026
-Umbuzeiro,8.2,11.45,0.4,1. Nulo,#A1A1A1,17/12/2026
-Riachão do Bacamarte,12.4,7.16,0.8,2. Baixo,#C0C276,17/12/2026
-Pilõezinhos,8.1,6.29,0.3,1. Nulo,#A1A1A1,17/12/2026
-Lucena,6.2,7.78,0.2,1. Nulo,#A1A1A1,17/12/2026
-Juripiranga,10.8,9.56,0.6,2. Baixo,#C0C276,17/12/2026
-Queimadas,11.4,8.82,0.7,2. Baixo,#C0C276,17/12/2026
-João Pessoa,8.5,8.08,0.4,1. Nulo,#A1A1A1,17/12/2026
-Assunção,15.5,35.6,1.7,2. Baixo,#C0C276,17/12/2026
-São Vicente do Seridó,15.3,32.6,1.6,2. Baixo,#C0C276,17/12/2026
-Cacimbas,15.6,35.6,1.7,2. Baixo,#C0C276,17/12/2026
-Camalaú,17.6,32.8,2.5,3. Moderado,#E8A523,17/12/2026
-Monteiro,17.3,32.92,2.4,3. Moderado,#E8A523,17/12/2026
+Conde,6.3,3.91,0.2,1. Nulo,#A1A1A1,18/12/2026
+Umbuzeiro,10.3,12.31,0.5,2. Baixo,#C0C276,18/12/2026
+Riachão do Bacamarte,10.5,4.97,0.6,2. Baixo,#C0C276,18/12/2026
+Pilõezinhos,7.3,4.4,0.3,1. Nulo,#A1A1A1,18/12/2026
+Lucena,6.1,5.43,0.2,1. Nulo,#A1A1A1,18/12/2026
+Juripiranga,10.6,10.47,0.6,2. Baixo,#C0C276,18/12/2026
+Queimadas,10.3,6.14,0.5,2. Baixo,#C0C276,18/12/2026
+João Pessoa,8.1,9.05,0.3,1. Nulo,#A1A1A1,18/12/2026
+Assunção,17.2,36.2,2.3,3. Moderado,#E8A523,18/12/2026
+São Vicente do Seridó,15.6,32.9,1.7,2. Baixo,#C0C276,18/12/2026
+Cacimbas,19.3,24.64,3.5,4. Alto (Alerta),#DE5C0B,18/12/2026
+Camalaú,19.5,33.6,3.7,4. Alto (Alerta),#DE5C0B,18/12/2026
+Monteiro,20.0,33.64,4.1,4. Alto (Alerta),#DE5C0B,18/12/2026
 Alhandra,8.2,6.49,0.4,1. Nulo,#A1A1A1,17/12/2026
 Alagoa Grande,12.5,8.36,0.9,2. Baixo,#C0C276,17/12/2026
-Bananeiras,9.3,6.93,0.4,2. Baixo,#C0C276,17/12/2026
-Barra de Santa Rosa,13.1,18.17,1.0,2. Baixo,#C0C276,17/12/2026
-Mari,11.6,19.78,0.7,2. Baixo,#C0C276,17/12/2026
-São Sebastião de Lagoa de Roça,9.9,11.41,0.5,2. Baixo,#C0C276,17/12/2026
-Riachão do Poço,11.7,6.79,0.7,2. Baixo,#C0C276,17/12/2026
-Matinhas,10.1,2.76,0.5,2. Baixo,#C0C276,17/12/2026
-Tenório,15.4,35.6,1.6,2. Baixo,#C0C276,17/12/2026
-Coxixola,15.1,26.02,1.5,2. Baixo,#C0C276,17/12/2026
-Riachão,9.2,10.43,0.4,2. Baixo,#C0C276,17/12/2026
+Bananeiras,8.1,4.83,0.3,1. Nulo,#A1A1A1,18/12/2026
+Barra de Santa Rosa,12.6,12.58,0.9,2. Baixo,#C0C276,18/12/2026
+Mari,10.4,13.68,0.6,2. Baixo,#C0C276,18/12/2026
+São Sebastião de Lagoa de Roça,8.6,7.98,0.4,1. Nulo,#A1A1A1,18/12/2026
+Riachão do Poço,10.5,7.7,0.6,2. Baixo,#C0C276,18/12/2026
+Matinhas,9.1,3.76,0.4,2. Baixo,#C0C276,18/12/2026
+Tenório,17.0,24.64,2.2,3. Moderado,#E8A523,18/12/2026
+Coxixola,16.2,26.74,1.9,2. Baixo,#C0C276,18/12/2026
+Riachão,10.6,7.23,0.6,2. Baixo,#C0C276,18/12/2026
 Barra de Santana,12.3,13.02,0.8,2. Baixo,#C0C276,17/12/2026
-Quixaba,17.8,26.02,2.6,3. Moderado,#E8A523,17/12/2026
-Alagoinha,10.4,6.65,0.6,2. Baixo,#C0C276,17/12/2026
-Duas Estradas,10.7,10.21,0.6,2. Baixo,#C0C276,17/12/2026
-Ouro Velho,17.1,32.0,2.3,3. Moderado,#E8A523,17/12/2026
-Araruna,9.1,11.27,0.4,2. Baixo,#C0C276,17/12/2026
-Barra de São Miguel,14.2,21.2,1.2,2. Baixo,#C0C276,17/12/2026
+Quixaba,21.0,26.74,4.9,5. Muito Alto,#DE1010,18/12/2026
+Alagoinha,10.7,4.64,0.6,2. Baixo,#C0C276,18/12/2026
+Duas Estradas,10.4,7.12,0.6,2. Baixo,#C0C276,18/12/2026
+Ouro Velho,18.4,32.86,2.9,4. Alto (Alerta),#DE5C0B,18/12/2026
+Araruna,10.5,7.84,0.6,2. Baixo,#C0C276,18/12/2026
+Barra de São Miguel,15.0,22.01,1.5,2. Baixo,#C0C276,18/12/2026
 Caraúbas,15.1,29.26,1.5,2. Baixo,#C0C276,17/12/2026
 Congo,16.6,35.6,2.1,3. Moderado,#E8A523,17/12/2026
 Riacho de Santo Antônio,10.8,13.6,0.6,2. Baixo,#C0C276,17/12/2026
-Caaporã,7.5,4.3,0.3,1. Nulo,#A1A1A1,17/12/2026
-Desterro,16.2,35.6,1.9,3. Moderado,#E8A523,17/12/2026
-Algodão de Jandaíra,11.7,18.01,0.7,2. Baixo,#C0C276,17/12/2026
-Araçagi,11.2,8.8,0.7,2. Baixo,#C0C276,17/12/2026
-Cuité,10.4,19.43,0.6,2. Baixo,#C0C276,17/12/2026
-Solânea,9.4,8.94,0.5,2. Baixo,#C0C276,17/12/2026
-Boa Vista,11.9,32.6,0.8,2. Baixo,#C0C276,17/12/2026
-Areial,11.1,19.98,0.7,2. Baixo,#C0C276,17/12/2026
-Massaranduba,10.3,5.15,0.5,2. Baixo,#C0C276,17/12/2026
-Pitimbu,6.7,7.12,0.3,1. Nulo,#A1A1A1,17/12/2026
-Lagoa Seca,9.2,3.43,0.4,2. Baixo,#C0C276,17/12/2026
-Remígio,9.2,11.83,0.4,2. Baixo,#C0C276,17/12/2026
-Passagem,16.2,35.6,1.9,3. Moderado,#E8A523,17/12/2026
-Arara,7.6,3.95,0.3,1. Nulo,#A1A1A1,17/12/2026
+Caaporã,7.3,5.3,0.3,1. Nulo,#A1A1A1,18/12/2026
+Desterro,18.4,36.2,3.0,4. Alto (Alerta),#DE5C0B,18/12/2026
+Algodão de Jandaíra,10.9,12.53,0.6,2. Baixo,#C0C276,18/12/2026
+Araçagi,11.0,6.11,0.6,2. Baixo,#C0C276,18/12/2026
+Cuité,12.2,20.33,0.8,2. Baixo,#C0C276,18/12/2026
+Solânea,8.9,9.91,0.4,2. Baixo,#C0C276,18/12/2026
+Boa Vista,14.2,22.33,1.2,2. Baixo,#C0C276,18/12/2026
+Areial,9.6,7.95,0.5,2. Baixo,#C0C276,18/12/2026
+Massaranduba,9.4,3.6,0.5,2. Baixo,#C0C276,18/12/2026
+Pitimbu,6.5,4.98,0.2,1. Nulo,#A1A1A1,18/12/2026
+Lagoa Seca,8.3,4.43,0.4,1. Nulo,#A1A1A1,18/12/2026
+Remígio,8.8,8.22,0.4,2. Baixo,#C0C276,18/12/2026
+Passagem,19.8,36.2,3.9,4. Alto (Alerta),#DE5C0B,18/12/2026
+Arara,8.8,2.77,0.4,1. Nulo,#A1A1A1,18/12/2026
 São José dos Ramos,11.5,5.14,0.7,2. Baixo,#C0C276,17/12/2026
-São Domingos do Cariri,14.1,26.02,1.2,2. Baixo,#C0C276,17/12/2026
-Zabelê,20.0,25.04,4.0,4. Alto (Alerta),#DE5C0B,17/12/2026
+São Domingos do Cariri,15.7,26.74,1.7,2. Baixo,#C0C276,18/12/2026
+Zabelê,21.7,25.85,5.6,5. Muito Alto,#DE1010,18/12/2026
 Natuba,8.1,4.72,0.3,1. Nulo,#A1A1A1,17/12/2026
-Cabedelo,6.1,5.55,0.2,1. Nulo,#A1A1A1,17/12/2026
-Caturité,12.4,15.32,0.8,2. Baixo,#C0C276,17/12/2026
-Boqueirão,10.6,19.09,0.6,2. Baixo,#C0C276,17/12/2026
-Caldas Brandão,11.9,9.56,0.8,2. Baixo,#C0C276,17/12/2026
-Ingá,12.4,9.02,0.8,2. Baixo,#C0C276,17/12/2026
-Sapé,10.8,18.71,0.6,2. Baixo,#C0C276,17/12/2026
-Areia de Baraúnas,16.2,30.0,1.9,2. Baixo,#C0C276,17/12/2026
-Alagoa Nova,8.7,5.62,0.4,1. Nulo,#A1A1A1,17/12/2026
+Cabedelo,6.5,3.88,0.2,1. Nulo,#A1A1A1,18/12/2026
+Caturité,13.1,10.61,1.0,2. Baixo,#C0C276,18/12/2026
+Boqueirão,13.8,13.2,1.1,2. Baixo,#C0C276,18/12/2026
+Caldas Brandão,10.1,10.47,0.5,2. Baixo,#C0C276,18/12/2026
+Ingá,10.7,9.96,0.6,2. Baixo,#C0C276,18/12/2026
+Sapé,10.0,19.37,0.5,2. Baixo,#C0C276,18/12/2026
+Areia de Baraúnas,18.4,31.0,2.9,4. Alto (Alerta),#DE5C0B,18/12/2026
+Alagoa Nova,7.8,3.94,0.3,1. Nulo,#A1A1A1,18/12/2026
 Areia,5.6,6.65,0.2,1. Nulo,#A1A1A1,17/12/2026
-Bayeux,7.8,8.92,0.3,1. Nulo,#A1A1A1,17/12/2026
-Cabaceiras,10.9,23.62,0.6,2. Baixo,#C0C276,17/12/2026
-Cacimba de Dentro,10.5,10.02,0.6,2. Baixo,#C0C276,17/12/2026
-Capim,9.6,12.42,0.5,2. Baixo,#C0C276,17/12/2026
-Curral de Cima,10.1,10.92,0.5,2. Baixo,#C0C276,17/12/2026
-Casserengue,10.4,10.85,0.6,2. Baixo,#C0C276,17/12/2026
-Cruz do Espírito Santo,9.8,7.04,0.5,2. Baixo,#C0C276,17/12/2026
+Bayeux,7.6,6.23,0.3,1. Nulo,#A1A1A1,18/12/2026
+Cabaceiras,15.0,24.13,1.5,2. Baixo,#C0C276,18/12/2026
+Cacimba de Dentro,11.1,6.95,0.6,2. Baixo,#C0C276,18/12/2026
+Capim,9.3,13.22,0.4,2. Baixo,#C0C276,18/12/2026
+Curral de Cima,9.8,7.55,0.5,2. Baixo,#C0C276,18/12/2026
+Casserengue,9.7,11.71,0.5,2. Baixo,#C0C276,18/12/2026
+Cruz do Espírito Santo,9.4,8.0,0.5,2. Baixo,#C0C276,18/12/2026
 Damião,9.5,12.08,0.5,2. Baixo,#C0C276,17/12/2026
-Dona Inês,8.6,7.83,0.4,1. Nulo,#A1A1A1,17/12/2026
-Esperança,11.0,30.29,0.7,2. Baixo,#C0C276,17/12/2026
-Fagundes,11.7,7.9,0.7,2. Baixo,#C0C276,17/12/2026
-Guarabira,9.9,11.4,0.5,2. Baixo,#C0C276,17/12/2026
-Gurinhém,12.2,7.99,0.8,2. Baixo,#C0C276,17/12/2026
-Jacaraú,9.6,17.44,0.5,2. Baixo,#C0C276,17/12/2026
-Gurjão,13.2,31.66,1.0,2. Baixo,#C0C276,17/12/2026
-Itabaiana,11.4,13.88,0.7,2. Baixo,#C0C276,17/12/2026
-Itapororoca,9.9,16.82,0.5,2. Baixo,#C0C276,17/12/2026
-Itatuba,12.3,10.96,0.8,2. Baixo,#C0C276,17/12/2026
+Dona Inês,9.4,8.8,0.5,2. Baixo,#C0C276,18/12/2026
+Esperança,10.0,11.98,0.5,2. Baixo,#C0C276,18/12/2026
+Fagundes,10.6,5.52,0.6,2. Baixo,#C0C276,18/12/2026
+Guarabira,10.3,7.95,0.5,2. Baixo,#C0C276,18/12/2026
+Gurinhém,10.9,8.97,0.6,2. Baixo,#C0C276,18/12/2026
+Jacaraú,9.6,12.01,0.5,2. Baixo,#C0C276,18/12/2026
+Gurjão,15.7,21.82,1.7,2. Baixo,#C0C276,18/12/2026
+Itabaiana,11.2,14.69,0.7,2. Baixo,#C0C276,18/12/2026
+Itapororoca,9.7,11.61,0.5,2. Baixo,#C0C276,18/12/2026
+Itatuba,11.5,11.86,0.7,2. Baixo,#C0C276,18/12/2026
 Livramento,15.8,35.6,1.8,2. Baixo,#C0C276,17/12/2026
 Juarez Távora,12.3,6.15,0.8,2. Baixo,#C0C276,17/12/2026
-Mataraca,7.0,11.05,0.3,1. Nulo,#A1A1A1,17/12/2026
-Maturéia,15.6,26.2,1.7,2. Baixo,#C0C276,17/12/2026
-Juazeirinho,14.5,34.7,1.3,2. Baixo,#C0C276,17/12/2026
-Lagoa de Dentro,10.9,14.75,0.6,2. Baixo,#C0C276,17/12/2026
-Mamanguape,8.8,16.49,0.4,2. Baixo,#C0C276,17/12/2026
+Mataraca,7.4,4.39,0.3,1. Nulo,#A1A1A1,18/12/2026
+Maturéia,18.2,26.86,2.8,3. Moderado,#E8A523,18/12/2026
+Juazeirinho,16.1,23.8,1.8,2. Baixo,#C0C276,18/12/2026
+Lagoa de Dentro,10.6,10.24,0.6,2. Baixo,#C0C276,18/12/2026
+Mamanguape,9.1,11.4,0.4,2. Baixo,#C0C276,18/12/2026
 Marcação,6.8,14.02,0.3,1. Nulo,#A1A1A1,17/12/2026
-Pedras de Fogo,8.9,13.43,0.4,2. Baixo,#C0C276,17/12/2026
-Mulungu,12.1,14.8,0.8,2. Baixo,#C0C276,17/12/2026
-Santa Luzia,17.9,35.6,2.7,3. Moderado,#E8A523,17/12/2026
-Olivedos,12.6,20.66,0.9,2. Baixo,#C0C276,17/12/2026
+Pedras de Fogo,9.1,14.26,0.4,2. Baixo,#C0C276,18/12/2026
+Mulungu,10.6,10.24,0.6,2. Baixo,#C0C276,18/12/2026
+Santa Luzia,19.6,36.2,3.8,4. Alto (Alerta),#DE5C0B,18/12/2026
+Olivedos,13.8,21.42,1.1,2. Baixo,#C0C276,18/12/2026
 Pilar,11.3,6.29,0.7,2. Baixo,#C0C276,17/12/2026
-Parari,15.0,32.8,1.5,2. Baixo,#C0C276,17/12/2026
-Pilões,7.3,3.2,0.3,1. Nulo,#A1A1A1,17/12/2026
-Pirpirituba,10.3,10.55,0.5,2. Baixo,#C0C276,17/12/2026
+Parari,16.7,33.6,2.1,3. Moderado,#E8A523,18/12/2026
+Pilões,7.4,4.2,0.3,1. Nulo,#A1A1A1,18/12/2026
+Pirpirituba,9.3,7.34,0.4,2. Baixo,#C0C276,18/12/2026
 Picuí,12.7,23.62,0.9,2. Baixo,#C0C276,17/12/2026
-Salgado de São Félix,10.8,11.75,0.6,2. Baixo,#C0C276,17/12/2026
-Santa Rita,8.1,5.81,0.3,1. Nulo,#A1A1A1,17/12/2026
-Santo André,15.2,32.8,1.5,2. Baixo,#C0C276,17/12/2026
-São João do Cariri,14.8,26.02,1.4,2. Baixo,#C0C276,17/12/2026
-São José do Bonfim,18.1,26.02,2.7,3. Moderado,#E8A523,17/12/2026
-São José do Sabugi,17.2,39.8,2.3,3. Moderado,#E8A523,17/12/2026
-Sertãozinho,10.7,10.21,0.6,2. Baixo,#C0C276,17/12/2026
-São José dos Cordeiros,15.3,32.8,1.6,2. Baixo,#C0C276,17/12/2026
-São Mamede,17.2,35.6,2.3,3. Moderado,#E8A523,17/12/2026
-São Miguel de Taipu,10.6,8.99,0.6,2. Baixo,#C0C276,17/12/2026
-Serra Branca,15.7,35.6,1.7,2. Baixo,#C0C276,17/12/2026
-Sossêgo,13.7,23.7,1.1,2. Baixo,#C0C276,17/12/2026
-Serraria,7.3,3.2,0.3,1. Nulo,#A1A1A1,17/12/2026
-Sobrado,11.2,6.29,0.7,2. Baixo,#C0C276,17/12/2026
-Soledade,12.4,35.6,0.9,2. Baixo,#C0C276,17/12/2026
-Sumé,17.1,30.0,2.3,3. Moderado,#E8A523,17/12/2026
-Tacima,9.3,13.17,0.4,2. Baixo,#C0C276,17/12/2026
-Taperoá,15.6,30.0,1.7,2. Baixo,#C0C276,17/12/2026
-Várzea,18.8,30.0,3.2,4. Alto (Alerta),#DE5C0B,17/12/2026
-Boa Ventura,22.2,9.62,6.0,5. Muito Alto,#DE1010,17/12/2026
-Pombal,17.8,39.8,2.6,3. Moderado,#E8A523,17/12/2026
-Juru,22.0,16.71,5.8,5. Muito Alto,#DE1010,17/12/2026
-Princesa Isabel,21.1,29.0,5.0,5. Muito Alto,#DE1010,17/12/2026
-Santana de Mangueira,19.2,29.4,3.4,4. Alto (Alerta),#DE5C0B,17/12/2026
-Diamante,21.9,15.78,5.7,5. Muito Alto,#DE1010,17/12/2026
-Pedra Branca,19.0,17.0,3.2,4. Alto (Alerta),#DE5C0B,17/12/2026
-Piancó,22.5,15.38,6.4,5. Muito Alto,#DE1010,17/12/2026
+Salgado de São Félix,9.0,12.61,0.4,2. Baixo,#C0C276,18/12/2026
+Santa Rita,7.9,4.06,0.3,1. Nulo,#A1A1A1,18/12/2026
+Santo André,16.8,22.82,2.1,3. Moderado,#E8A523,18/12/2026
+São João do Cariri,15.5,26.74,1.6,2. Baixo,#C0C276,18/12/2026
+São José do Bonfim,21.3,26.74,5.2,5. Muito Alto,#DE1010,18/12/2026
+São José do Sabugi,18.9,40.1,3.3,4. Alto (Alerta),#DE5C0B,18/12/2026
+Sertãozinho,10.4,7.12,0.6,2. Baixo,#C0C276,18/12/2026
+São José dos Cordeiros,17.4,33.6,2.4,3. Moderado,#E8A523,18/12/2026
+São Mamede,20.1,36.2,4.2,4. Alto (Alerta),#DE5C0B,18/12/2026
+São Miguel de Taipu,10.1,9.93,0.5,2. Baixo,#C0C276,18/12/2026
+Serra Branca,16.9,36.2,2.2,3. Moderado,#E8A523,18/12/2026
+Sossêgo,12.4,16.35,0.9,2. Baixo,#C0C276,18/12/2026
+Serraria,7.5,4.2,0.3,1. Nulo,#A1A1A1,18/12/2026
+Sobrado,10.7,7.23,0.6,2. Baixo,#C0C276,18/12/2026
+Soledade,15.4,24.43,1.6,2. Baixo,#C0C276,18/12/2026
+Sumé,18.6,31.0,3.1,4. Alto (Alerta),#DE5C0B,18/12/2026
+Tacima,10.9,9.15,0.6,2. Baixo,#C0C276,18/12/2026
+Taperoá,18.1,31.0,2.8,3. Moderado,#E8A523,18/12/2026
+Várzea,20.1,31.0,4.1,4. Alto (Alerta),#DE5C0B,18/12/2026
+Boa Ventura,18.9,10.62,3.1,4. Alto (Alerta),#DE5C0B,18/12/2026
+Pombal,19.3,40.1,3.6,4. Alto (Alerta),#DE5C0B,18/12/2026
+Juru,23.1,11.7,7.2,5. Muito Alto,#DE1010,18/12/2026
+Princesa Isabel,22.1,20.3,6.0,5. Muito Alto,#DE1010,18/12/2026
+Santana de Mangueira,20.4,30.4,4.4,4. Alto (Alerta),#DE5C0B,18/12/2026
+Diamante,18.8,11.05,3.1,4. Alto (Alerta),#DE5C0B,18/12/2026
+Pedra Branca,19.8,18.0,3.8,4. Alto (Alerta),#DE5C0B,18/12/2026
+Piancó,20.4,10.74,4.2,4. Alto (Alerta),#DE5C0B,18/12/2026
 Igaracy,20.9,15.93,4.7,4. Alto (Alerta),#DE5C0B,17/12/2026
 Curral Velho,20.8,21.4,4.7,4. Alto (Alerta),#DE5C0B,17/12/2026
-Bernardino Batista,18.8,30.52,3.2,4. Alto (Alerta),#DE5C0B,17/12/2026
+Bernardino Batista,18.6,12.19,3.0,4. Alto (Alerta),#DE5C0B,18/12/2026
 Conceição,21.4,29.4,5.3,5. Muito Alto,#DE1010,17/12/2026
 Manaíra,18.3,15.78,2.8,3. Moderado,#E8A523,17/12/2026
-Nazarezinho,20.0,22.77,4.0,4. Alto (Alerta),#DE5C0B,17/12/2026
-São José de Espinharas,17.1,16.9,2.2,3. Moderado,#E8A523,17/12/2026
-Brejo dos Santos,16.1,39.8,1.9,2. Baixo,#C0C276,17/12/2026
-Santa Cruz,16.8,34.24,2.1,3. Moderado,#E8A523,17/12/2026
-Poço Dantas,15.1,24.65,1.5,2. Baixo,#C0C276,17/12/2026
-Mato Grosso,17.7,32.6,2.6,3. Moderado,#E8A523,17/12/2026
-Santa Helena,19.8,25.3,3.8,4. Alto (Alerta),#DE5C0B,17/12/2026
-Triunfo,20.1,25.3,4.1,4. Alto (Alerta),#DE5C0B,17/12/2026
-Paulista,17.1,32.6,2.3,3. Moderado,#E8A523,17/12/2026
+Nazarezinho,15.3,23.67,1.6,2. Baixo,#C0C276,18/12/2026
+São José de Espinharas,18.4,17.78,2.9,3. Moderado,#E8A523,18/12/2026
+Brejo dos Santos,16.3,40.1,2.0,3. Moderado,#E8A523,18/12/2026
+Santa Cruz,16.5,23.77,2.0,3. Moderado,#E8A523,18/12/2026
+Poço Dantas,19.0,17.12,3.2,4. Alto (Alerta),#DE5C0B,18/12/2026
+Mato Grosso,18.4,32.9,2.9,4. Alto (Alerta),#DE5C0B,18/12/2026
+Santa Helena,18.0,17.71,2.7,3. Moderado,#E8A523,18/12/2026
+Triunfo,18.1,17.71,2.7,3. Moderado,#E8A523,18/12/2026
+Paulista,19.3,32.9,3.5,4. Alto (Alerta),#DE5C0B,18/12/2026
 Uiraúna,16.6,32.6,2.1,3. Moderado,#E8A523,17/12/2026
-Coremas,18.7,21.91,3.1,4. Alto (Alerta),#DE5C0B,17/12/2026
+Coremas,15.9,22.87,1.8,2. Baixo,#C0C276,18/12/2026
 Aparecida,18.4,32.8,2.9,4. Alto (Alerta),#DE5C0B,17/12/2026
-Mãe d'Água,15.0,24.14,1.5,2. Baixo,#C0C276,17/12/2026
+Mãe d'Água,19.9,16.76,3.9,4. Alto (Alerta),#DE5C0B,18/12/2026
 Água Branca,24.3,31.55,9.3,6. Critico,#82001F,17/12/2026
-Poço de José de Moura,19.1,36.37,3.4,4. Alto (Alerta),#DE5C0B,17/12/2026
-Santana dos Garrotes,20.2,16.11,4.1,4. Alto (Alerta),#DE5C0B,17/12/2026
-Malta,17.8,28.96,2.6,3. Moderado,#E8A523,17/12/2026
-Carrapateira,21.5,21.4,5.3,5. Muito Alto,#DE1010,17/12/2026
+Poço de José de Moura,19.1,25.12,3.3,4. Alto (Alerta),#DE5C0B,18/12/2026
+Santana dos Garrotes,21.5,17.11,5.3,5. Muito Alto,#DE1010,18/12/2026
+Malta,19.6,29.47,3.7,4. Alto (Alerta),#DE5C0B,18/12/2026
+Carrapateira,17.8,14.98,2.5,3. Moderado,#E8A523,18/12/2026
 Vista Serrana,18.2,32.6,2.8,3. Moderado,#E8A523,17/12/2026
-Cachoeira dos Índios,20.6,30.62,4.5,4. Alto (Alerta),#DE5C0B,17/12/2026
-Santa Teresinha,17.6,32.92,2.5,3. Moderado,#E8A523,17/12/2026
-Brejo do Cruz,17.7,35.6,2.6,3. Moderado,#E8A523,17/12/2026
-Belém do Brejo do Cruz,17.9,30.0,2.7,3. Moderado,#E8A523,17/12/2026
-Marizópolis,19.1,21.4,3.3,4. Alto (Alerta),#DE5C0B,17/12/2026
-Jericó,17.8,39.8,2.6,3. Moderado,#E8A523,17/12/2026
-Joca Claudino,18.4,33.64,3.0,4. Alto (Alerta),#DE5C0B,17/12/2026
-Lastro,16.7,25.07,2.1,3. Moderado,#E8A523,17/12/2026
-Catolé do Rocha,16.2,45.0,1.9,3. Moderado,#E8A523,17/12/2026
-São José de Piranhas,22.0,22.41,5.9,5. Muito Alto,#DE1010,17/12/2026
-Aguiar,20.3,14.8,4.2,4. Alto (Alerta),#DE5C0B,17/12/2026
-Riacho dos Cavalos,18.0,30.22,2.7,3. Moderado,#E8A523,17/12/2026
-São José de Princesa,21.8,29.0,5.7,5. Muito Alto,#DE1010,17/12/2026
-Sousa,18.0,21.8,2.7,3. Moderado,#E8A523,17/12/2026
-Cajazeiras,21.3,25.3,5.2,5. Muito Alto,#DE1010,17/12/2026
+Cachoeira dos Índios,16.5,6.11,1.9,3. Moderado,#E8A523,18/12/2026
+Santa Teresinha,19.4,33.64,3.6,4. Alto (Alerta),#DE5C0B,18/12/2026
+Brejo do Cruz,17.3,36.2,2.4,3. Moderado,#E8A523,18/12/2026
+Belém do Brejo do Cruz,16.7,31.0,2.1,3. Moderado,#E8A523,18/12/2026
+Marizópolis,16.6,22.4,2.0,3. Moderado,#E8A523,18/12/2026
+Jericó,18.0,40.1,2.8,3. Moderado,#E8A523,18/12/2026
+Joca Claudino,17.9,13.34,2.6,3. Moderado,#E8A523,18/12/2026
+Lastro,18.2,17.41,2.8,3. Moderado,#E8A523,18/12/2026
+Catolé do Rocha,16.7,45.0,2.1,3. Moderado,#E8A523,18/12/2026
+São José de Piranhas,16.8,15.69,2.1,3. Moderado,#E8A523,18/12/2026
+Aguiar,16.9,15.8,2.1,3. Moderado,#E8A523,18/12/2026
+Riacho dos Cavalos,19.2,30.73,3.4,4. Alto (Alerta),#DE5C0B,18/12/2026
+São José de Princesa,20.5,30.0,4.4,4. Alto (Alerta),#DE5C0B,18/12/2026
+Sousa,17.5,22.8,2.4,3. Moderado,#E8A523,18/12/2026
+Cajazeiras,16.2,10.12,1.8,2. Baixo,#C0C276,18/12/2026
 Patos,18.2,22.1,2.8,3. Moderado,#E8A523,17/12/2026
-São Domingos,18.2,32.92,2.8,3. Moderado,#E8A523,17/12/2026
-Bom Jesus,20.0,29.0,4.0,4. Alto (Alerta),#DE5C0B,17/12/2026
+São Domingos,17.8,33.64,2.6,3. Moderado,#E8A523,18/12/2026
+Bom Jesus,17.3,11.6,2.3,3. Moderado,#E8A523,18/12/2026
 Cajazeirinhas,18.8,24.14,3.1,4. Alto (Alerta),#DE5C0B,17/12/2026
-Condado,17.4,31.24,2.4,3. Moderado,#E8A523,17/12/2026
-São Bentinho,18.2,32.92,2.8,3. Moderado,#E8A523,17/12/2026
-São João do Rio do Peixe,20.0,19.44,4.0,4. Alto (Alerta),#DE5C0B,17/12/2026
-Emas,20.0,22.97,4.0,4. Alto (Alerta),#DE5C0B,17/12/2026
-Imaculada,20.7,22.42,4.6,4. Alto (Alerta),#DE5C0B,17/12/2026
-Santa Inês,21.0,29.7,4.9,5. Muito Alto,#DE1010,17/12/2026
-Monte Horebe,20.2,21.4,4.1,4. Alto (Alerta),#DE5C0B,17/12/2026
-Ibiara,21.8,29.0,5.7,5. Muito Alto,#DE1010,17/12/2026
-Bonito de Santa Fé,20.1,24.1,4.1,4. Alto (Alerta),#DE5C0B,17/12/2026
-Itaporanga,21.6,11.16,5.4,5. Muito Alto,#DE1010,17/12/2026
+Condado,18.9,32.08,3.3,4. Alto (Alerta),#DE5C0B,18/12/2026
+São Bentinho,20.0,33.64,4.1,4. Alto (Alerta),#DE5C0B,18/12/2026
+São João do Rio do Peixe,19.9,13.58,3.8,4. Alto (Alerta),#DE5C0B,18/12/2026
+Emas,20.5,23.86,4.4,4. Alto (Alerta),#DE5C0B,18/12/2026
+Imaculada,21.8,23.34,5.7,5. Muito Alto,#DE1010,18/12/2026
+Santa Inês,17.6,30.7,2.5,3. Moderado,#E8A523,18/12/2026
+Monte Horebe,16.3,14.98,1.9,2. Baixo,#C0C276,18/12/2026
+Ibiara,19.0,30.0,3.3,4. Alto (Alerta),#DE5C0B,18/12/2026
+Bonito de Santa Fé,15.2,25.1,1.5,2. Baixo,#C0C276,18/12/2026
+Itaporanga,18.3,12.16,2.8,3. Moderado,#E8A523,18/12/2026
 Nova Olinda,19.0,17.0,3.2,4. Alto (Alerta),#DE5C0B,17/12/2026
-São José de Caiana,19.7,21.1,3.7,4. Alto (Alerta),#DE5C0B,17/12/2026
-São João do Tigre,16.3,21.2,1.9,2. Baixo,#C0C276,17/12/2026
+São José de Caiana,16.1,22.1,1.8,2. Baixo,#C0C276,18/12/2026
+São João do Tigre,18.1,14.71,2.7,3. Moderado,#E8A523,18/12/2026
 Caiçara,10.1,13.45,0.5,2. Baixo,#C0C276,17/12/2026
-Amparo,16.8,32.8,2.1,3. Moderado,#E8A523,17/12/2026
+Amparo,18.4,33.6,2.9,4. Alto (Alerta),#DE5C0B,18/12/2026
 Frei Martinho,14.1,29.11,1.2,2. Baixo,#C0C276,17/12/2026
-Logradouro,9.7,10.92,0.5,2. Baixo,#C0C276,17/12/2026
-Prata,17.5,30.0,2.4,3. Moderado,#E8A523,17/12/2026
-Teixeira,14.3,35.86,1.3,2. Baixo,#C0C276,17/12/2026
-Cubati,14.4,37.7,1.3,2. Baixo,#C0C276,17/12/2026
-Mogeiro,12.1,6.3,0.8,2. Baixo,#C0C276,17/12/2026
-Nova Palmeira,15.3,45.0,1.6,2. Baixo,#C0C276,17/12/2026
-Serra da Raiz,9.7,11.5,0.5,2. Baixo,#C0C276,17/12/2026
-Olho d'Água,21.8,21.4,5.7,5. Muito Alto,#DE1010,17/12/2026
-Bom Sucesso,16.4,35.6,2.0,3. Moderado,#E8A523,17/12/2026
-São José da Lagoa Tapada,19.3,29.0,3.5,4. Alto (Alerta),#DE5C0B,17/12/2026
-São Bento,18.4,39.8,3.0,4. Alto (Alerta),#DE5C0B,17/12/2026
+Logradouro,10.5,7.55,0.6,2. Baixo,#C0C276,18/12/2026
+Prata,19.4,21.0,3.5,4. Alto (Alerta),#DE5C0B,18/12/2026
+Teixeira,18.0,36.37,2.7,3. Moderado,#E8A523,18/12/2026
+Cubati,13.5,25.9,1.1,2. Baixo,#C0C276,18/12/2026
+Mogeiro,10.7,7.27,0.6,2. Baixo,#C0C276,18/12/2026
+Nova Palmeira,15.5,45.0,1.7,2. Baixo,#C0C276,18/12/2026
+Serra da Raiz,9.0,8.02,0.4,2. Baixo,#C0C276,18/12/2026
+Olho d'Água,22.6,22.4,6.6,5. Muito Alto,#DE1010,18/12/2026
+Bom Sucesso,17.0,14.08,2.2,3. Moderado,#E8A523,18/12/2026
+São José da Lagoa Tapada,16.9,30.0,2.2,3. Moderado,#E8A523,18/12/2026
+São Bento,19.6,40.1,3.8,4. Alto (Alerta),#DE5C0B,18/12/2026
 São Francisco,17.2,30.0,2.3,3. Moderado,#E8A523,17/12/2026
-Lagoa,17.5,45.0,2.5,3. Moderado,#E8A523,17/12/2026
-Vieirópolis,16.5,24.55,2.0,3. Moderado,#E8A523,17/12/2026
-Catingueira,19.5,32.92,3.7,4. Alto (Alerta),#DE5C0B,17/12/2026
-Tavares,23.7,21.4,8.1,6. Critico,#82001F,17/12/2026
+Lagoa,17.9,45.0,2.7,3. Moderado,#E8A523,18/12/2026
+Vieirópolis,18.7,16.84,3.0,4. Alto (Alerta),#DE5C0B,18/12/2026
+Catingueira,20.5,33.64,4.5,4. Alto (Alerta),#DE5C0B,18/12/2026
+Tavares,21.6,22.4,5.5,5. Muito Alto,#DE1010,18/12/2026
 Belém,9.8,11.5,0.5,2. Baixo,#C0C276,17/12/2026
-Pocinhos,11.4,31.96,0.7,2. Baixo,#C0C276,17/12/2026
-Cuité de Mamanguape,11.0,12.28,0.6,2. Baixo,#C0C276,17/12/2026
+Pocinhos,11.9,22.03,0.8,2. Baixo,#C0C276,18/12/2026
+Cuité de Mamanguape,10.4,8.48,0.6,2. Baixo,#C0C276,18/12/2026
 Rio Tinto,6.8,14.02,0.3,1. Nulo,#A1A1A1,17/12/2026
-Serra Grande,20.0,21.1,4.0,4. Alto (Alerta),#DE5C0B,17/12/2026
+Serra Grande,15.3,8.44,1.5,2. Baixo,#C0C276,18/12/2026
